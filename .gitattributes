@@ -1,3 +1,4 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 Graphviz/** linguist-vendored
+espeak_lib/** linguist-vendored
