@@ -2,3 +2,4 @@
 * text=auto
 Graphviz/** linguist-vendored
 espeak_lib/** linguist-vendored
+out_files/** linguist-vendored
